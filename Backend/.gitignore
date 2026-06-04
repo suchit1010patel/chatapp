@@ -1,0 +1,6 @@
+.venv
+
+# help to ignore files
+__pycache__/
+*.pyc
+

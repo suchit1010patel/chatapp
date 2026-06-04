@@ -1,0 +1,38 @@
+/* making the container in the center both horizontally and vertically */
+.App {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.container {
+  width: 400px;
+  padding: 20px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  /* box-shadow */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  background-color: #f9f9f9;
+}
+.join-room {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;        /* space between inputs and button */
+  width: 100%;
+}
+
+.join-room input,
+.join-room button {
+  width: 100%;      /* make them full-width so they stack neatly */
+  box-sizing: border-box;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+.join-room button:hover {
+  background-color: #0056b3;
+}
